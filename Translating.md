@@ -28,7 +28,7 @@ app/
 Only the `en` directory is _required_. The translations.js file looks like:
 
 ```js
-{
+export default {
   appName: 'Aufgaben',
   task: {
     new: 'Neu',
